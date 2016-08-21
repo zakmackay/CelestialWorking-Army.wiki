@@ -3,3 +3,6 @@ In order to maintain compatibility with other mods I don't touch the technology 
 Telepathy:
 * 10% army morale damage
 * 5% army damage
+
+Will to power:
+* 10% morale
