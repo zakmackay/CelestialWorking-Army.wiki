@@ -23,7 +23,6 @@ These armies use resources and special slot to form a more powerful army. The po
 Defensive armies use 1/3 the force limit of offensive armies. So you can build 6 defensive xeno cavalry per resource.
 
 # Other changes
-* 24 armies per planet up from 12
 * Planetary fortifications per pop increased.
 * Lack of fortifications does not increase damage anymore.
 * Army changed. Health and damage are keep about the same.
