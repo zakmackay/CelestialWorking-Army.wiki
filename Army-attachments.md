@@ -1,0 +1,1 @@
+Removed when being reworked. They add micromanagement to the armies which is the primary reason they are gone.
