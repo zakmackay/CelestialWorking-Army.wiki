@@ -9,7 +9,7 @@ This is how many armies you can sustain. Every one can sustain 5 armies plus one
 You get 1 special soldier for every level of capital. Planetary administration you get 1. Planetary capital you get 2. Empire complex you get 3.
 
 ## Force limit slave
-Slaves use there own force limit instead of force limit. You require a slave processing facility on the world and you get 1 for every 3 slave pops. Slave armies don't use normal force limit but draw from this instead. This is beacuse slaves are OP OP.
+Slaves use there own force limit instead of force limit. You get 1 for every 3 slave pops. Slave armies don't use normal force limit but draw from this instead. This is beacuse slaves are OP OP.
 
 ## Force limit resources
 There is currently 3 resource armies in the game xeno cavalry, hover tanks, and titanic beasts. You get these from colonizing specific worlds or building special buildings gives you these. You can build 2 armies per resource.
