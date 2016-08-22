@@ -6,3 +6,7 @@ Telepathy:
 
 Will to power:
 * 10% morale
+
+Gene_expression
+* 10% army health
+* 5% army damage
