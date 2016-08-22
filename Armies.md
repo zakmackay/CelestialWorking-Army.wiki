@@ -98,6 +98,7 @@ First is offensive second is defensive
 * EC 0/0
 * Does not have a species
 * 2 per migration treaty
+* Requires xeno integration
 
 # Resources
 ## Hover tank
@@ -109,6 +110,7 @@ First is offensive second is defensive
 * Time 180/120
 * Mineral 100/50
 * EC 40/20
+* Requires hover tank research
 
 ## Xeno cav
 * Health 750
@@ -119,6 +121,7 @@ First is offensive second is defensive
 * Time 180/120
 * Mineral 100/50
 * EC 0/0
+* Requires Alien Life Studies (xeno pets)
 
 ## Titanic beasts
 * Health 1500
@@ -141,6 +144,7 @@ First is offensive second is defensive
 * Time 180/120
 * Mineral 150/75
 * EC 50/25
+* Requires Alien Life Studies and telepathy
 
 ## Hover synths
 * Health 1375
@@ -151,7 +155,7 @@ First is offensive second is defensive
 * Time 180/120
 * Mineral 150/75
 * EC 50/25
-
+* Requires synthetics and hover tank research
 
 ## xenomorph Titanic beasts
 
