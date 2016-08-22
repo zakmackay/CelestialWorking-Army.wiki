@@ -31,11 +31,9 @@ Defensive armies use 1/3 the force limit of offensive armies. So you can build 6
 * Blockades are worth much less. from 25% to 5%.
 * 2.5+0.25->0.5+0.25. So they are worth less. A 12 building world gives you 3.5 where before it gave 5.5
 # To do
-* finish resources deposits, clusters etc
 * pretty and text it up
 * debug
 * rework despotic hegemony
-* add planetary fortress
 * Add upgrader
 
 # Planned/debated features
