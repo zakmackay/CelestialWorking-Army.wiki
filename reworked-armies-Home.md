@@ -27,3 +27,4 @@ Defensive armies don't consume force limit.
 * Allow to put more armies inside a world.
 * Add a warrior tradition trait with unique game play elements.
 * Marauders and warlords. Inside undefended territory a warlord may rise taking a portion of your income.
+* Make primitives able to better hold off invasions.
