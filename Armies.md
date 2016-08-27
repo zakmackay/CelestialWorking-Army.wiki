@@ -83,7 +83,6 @@
 * Maintenance 0.8
 * Mineral 200
 * EC 50
-* Needs cloning vat on planet
 
 ##Foreign
 * Health 625
