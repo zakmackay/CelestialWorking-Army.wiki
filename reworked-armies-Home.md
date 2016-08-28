@@ -1,7 +1,7 @@
 # Forcelimit
 
 ## Force limit
-This is how many armies you can sustain. Every one can sustain 5 armies plus one for every 5 pops.
+This is how many armies you can sustain. Every one can sustain 5 armies plus one for every 4 pops.
 
 ## Foreign armies
 Foreign armies can be recruited when you have the appropriate tech. You get 2 per migration treaty you have.
