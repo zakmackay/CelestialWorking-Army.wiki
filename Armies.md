@@ -96,3 +96,14 @@
 * Does not have a species
 * 2 per migration treaty
 * Requires xeno integration
+
+## Elite Guard
+* Health 750
+* Morale 450
+* Damage 0-17.5
+* Morale Damage 0-21
+* Maintenance 0.4
+* Time 115
+* Mineral 115
+* EC 15
+* Build for ruler
