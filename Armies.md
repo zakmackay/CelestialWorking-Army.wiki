@@ -19,25 +19,10 @@
 * EC 0
 
 ## Slave
-* Health 500
-* Morale 225
-* Damage 0-10
-* Morale Damage 0-7.5
-* Maintenance 0.2
-* time 60
-* mineral 30
-* EC 0
+* removed
 
 ## Clone
-* Health 575
-* Morale 375
-* Damage 0-13.5
-* Morale Damage 0-13.5
-* Time 60/45
-* Maintenance 0.3
-* Mineral 60
-* EC 10/5
-* Becomes more efficient at 19 armies then assault due to upkeep on clone facilities.
+* removed
 
 ## Robotic
 * Health 750
@@ -58,9 +43,9 @@
 * Damage 0-15
 * Morale Damage 0-45
 * Morale 450
-* Time 360/180
+* Time 180
 * Maintenance 0.4
-* Mineral 80
+* Mineral 60
 * EC 50
 
 ##xenomorph
@@ -70,8 +55,8 @@
 * Morale 300
 * Time 360/180
 * Maintenance 0.5
-* Mineral 130/65
-* EC 30/15
+* Mineral 100/
+* EC 30
 * Has no species
 
 ##Gene warrior
@@ -81,8 +66,8 @@
 * Morale 600
 * Time 360
 * Maintenance 0.8
-* Mineral 200
-* EC 50
+* Mineral 150
+* EC 100
 
 ##Foreign
 * Health 625
@@ -104,6 +89,6 @@
 * Morale Damage 0-21
 * Maintenance 0.4
 * Time 115
-* Mineral 115
-* EC 15
+* Mineral 80
 * Build for ruler
+* Despotic hegemony once per ruler
